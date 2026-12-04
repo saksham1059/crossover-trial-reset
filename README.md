@@ -62,4 +62,4 @@ This script is open-source and shared under the **MIT License**. Feel free to mo
 
 ## Troubleshooting
 
-Open a issue on GitHub. https://github.com/stacle-studios/crossover-trial-reset. Please provide the output of the script
+Open a issue on GitHub. https://github.com/saksham1059/crossover-trial-reset. Please provide the output of the script
